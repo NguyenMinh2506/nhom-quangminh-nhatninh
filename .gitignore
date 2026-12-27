@@ -1,5 +1,4 @@
-__pycache__/
-*.pyc
-.venv/
-venv/
 .env
+_pycache_/
+.ipynb_checkpoints/
+*.log
