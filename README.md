@@ -4,6 +4,6 @@
 - Tìm kiếm sinh viên
 - Thoát chương trình
 
-## Phân công công việc
-- Nguyễn Quang Minh (Leader): Quản lý dự án, xây dựng chương trình.
-- Vũ Nhật Ninh (Member): Hỗ trợ kiểm thử và hoàn thiện chương trình.
+## Thành viên
+- Nguyễn Quang Minh
+- Vũ Nhật Ninh
