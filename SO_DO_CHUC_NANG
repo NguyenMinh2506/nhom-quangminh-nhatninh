@@ -1,0 +1,31 @@
+# PHÂN TÍCH CHỨC NĂNG
+## Đề tài: Xây dựng chương trình quản lý sinh viên
+
+### 1. Quản lý dữ liệu sinh viên
+Nhập tên sinh viên.
+Nhập mã sinh viên.
+Tạo dữ liệu sinh viên dưới dạng từ điển.
+Thêm dữ liệu vào danh sách quản lý.
+
+
+### 2. Tra cứu và hiển thị thông tin
+Kiểm tra danh sách sinh viên có dữ liệu hay chưa.
+Nếu danh sách trống, thông báo chưa có sinh viên.
+Nếu có dữ liệu, duyệt danh sách và hiển thị tên, mã sinh viên.
+
+
+### 3. Điều khiển chương trình
+Hiển thị menu chức năng.
+Tiếp nhận lựa chọn của người dùng.
+Thực hiện chức năng tương ứng.
+Thông báo khi lựa chọn không hợp lệ.
+Kết thúc chương trình khi người dùng chọn thoát.
+
+
+### 4. Luồng hoạt động
+Khởi động chương trình.
+Hiển thị menu quản lý sinh viên.
+Người dùng chọn chức năng.
+Chương trình thực hiện chức năng được chọn.
+Quay lại menu nếu chưa chọn thoát.
+Kết thúc chương trình.
