@@ -1,8 +1,12 @@
-# Quản lý sinh viên
+## Chức năng
+- Thêm sinh viên
+- Hiển thị danh sách sinh viên
+- Tìm kiếm sinh viên
+- Thoát chương trình
 
-## Thành viên
-- Leader: Nguyễn Quang Minh
-- Member: Vũ Nhật Ninh
+## Phân công công việc
+- Nguyễn Quang Minh (Leader): Quản lý dự án, xây dựng chương trình.
+- Vũ Nhật Ninh (Member): Hỗ trợ kiểm thử và hoàn thiện chương trình.
 
-## Mô tả
-Dự án quản lý thông tin sinh viên.
+## Ngôn ngữ lập trình
+Python
